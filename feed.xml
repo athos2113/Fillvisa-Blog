@@ -3,7 +3,7 @@
     <title>Recoding Immigration</title>
     <link href="https://blog.fillvisa.com/feed.xml" rel="self" />
     <link href="https://blog.fillvisa.com" />
-    <updated>2026-10-28T15:58:44+05:30</updated>
+    <updated>2026-12-09T13:43:36+05:30</updated>
     <author>
         <name>Junaid Khan</name>
     </author>
@@ -34,6 +34,7 @@
 <p>At <a href="https://fillvisa.com/">Fillvisa</a>, I've been working on making immigration forms easier to complete.</p>
 <p>One particularly interesting engineering challenge has been transferring information from our modern web forms into government portals that weren't designed for third-party integrations.</p>
 <p>The solution? <strong>A bookmarklet.</strong></p>
+<p> </p>
 <p>Yes, that old browser technology from the early days of the web. Here's why I chose it over building a browser extension, and how we're using it for immigration forms.</p>
 <div class="post__toc">
 <h3>Table of Contents</h3>
@@ -75,6 +76,10 @@
 <p><strong>USCIS online filing:</strong> The U.S. Citizenship and Immigration Services offers online filing for certain immigration forms, but users must still work through the agency's own application interface.</p>
 </li>
 </ul>
+<div data-fillvisa-url="https://fillvisa.com/form/i-130/relationship?lang=en&amp;read=yes#share=2VG8to30AqBLQpdeQMPV9w,yXXtp2ZRiQ2kRXX-odIMygz8CIAcNlgL8ayjM6nO1vg" data-language="en" data-height="auto"> </div>
+<p>
+<script async="" src="https://fillvisa.com/embed.js"></script>
+</p>
 <p>These systems have different architectures and limitations, but they share a common challenge: users must enter large amounts of information into government-controlled websites. For applicants, this means tedious data entry.</p>
 <p>For immigration professionals managing dozens of clients, it means repeatedly transferring information they've already collected.</p>
 <p><strong>Why should someone have to enter the same information twice?</strong></p>
