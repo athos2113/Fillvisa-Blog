@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
-    <title>Recoding Immigration</title>
+    <title>Fillvisa Blog</title>
     <link href="https://blog.fillvisa.com/feed.xml" rel="self" />
     <link href="https://blog.fillvisa.com" />
-    <updated>2026-12-09T13:43:36+05:30</updated>
+    <updated>2026-12-11T21:00:05+05:30</updated>
     <author>
         <name>Junaid Khan</name>
     </author>
@@ -34,6 +34,7 @@
 <p>At <a href="https://fillvisa.com/">Fillvisa</a>, I've been working on making immigration forms easier to complete.</p>
 <p>One particularly interesting engineering challenge has been transferring information from our modern web forms into government portals that weren't designed for third-party integrations.</p>
 <p>The solution? <strong>A bookmarklet.</strong></p>
+<figure class="post__image"><img loading="lazy"  src="https://blog.fillvisa.com/media/posts/24/ds160-personal-1-walkthrough-3.png" alt="" width="2688" height="3174" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://blog.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-xs.png 640w ,https://blog.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-sm.png 768w ,https://blog.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-md.png 1024w ,https://blog.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-lg.png 1366w ,https://blog.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-xl.png 1600w ,https://blog.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-2xl.png 1920w"></figure>
 <p> </p>
 <p>Yes, that old browser technology from the early days of the web. Here's why I chose it over building a browser extension, and how we're using it for immigration forms.</p>
 <div class="post__toc">
