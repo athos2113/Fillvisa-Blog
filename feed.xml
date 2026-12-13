@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Fillvisa Blog</title>
-    <link href="https://blog.fillvisa.com/feed.xml" rel="self" />
-    <link href="https://blog.fillvisa.com" />
+    <link href="https://fillvisa.com/blog/feed.xml" rel="self" />
+    <link href="https://fillvisa.com/blog" />
     <updated>2026-12-13T13:36:45+05:30</updated>
     <author>
         <name>Junaid Khan</name>
     </author>
-    <id>https://blog.fillvisa.com</id>
+    <id>https://fillvisa.com/blog</id>
 
     <entry>
         <title>New Using a Bookmarklet to Populate Legacy Government Web Forms</title>
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://blog.fillvisa.com/using-bookmarklets-to-autofill-government-form/"/>
-        <id>https://blog.fillvisa.com/using-bookmarklets-to-autofill-government-form/</id>
+        <link href="https://fillvisa.com/blog/using-bookmarklets-to-autofill-government-form/"/>
+        <id>https://fillvisa.com/blog/using-bookmarklets-to-autofill-government-form/</id>
             <category term="Law + UX"/>
             <category term="Automation"/>
 
@@ -34,7 +34,7 @@
 <p>At <a href="https://fillvisa.com/">Fillvisa</a>, I've been working on making immigration forms easier to complete.</p>
 <p>One particularly interesting engineering challenge has been transferring information from our modern web forms into government portals that weren't designed for third-party integrations.</p>
 <p>The solution? <strong>A bookmarklet.</strong></p>
-<figure class="post__image"><img loading="lazy"  src="https://blog.fillvisa.com/media/posts/24/ds160-personal-1-walkthrough-3.png" alt="" width="2688" height="3174" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://blog.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-xs.png 640w ,https://blog.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-sm.png 768w ,https://blog.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-md.png 1024w ,https://blog.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-lg.png 1366w ,https://blog.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-xl.png 1600w ,https://blog.fillvisa.com/media/posts/24/responsive/ds160-personal-1-walkthrough-3-2xl.png 1920w"></figure>
+<figure class="post__image"><img loading="lazy"  src="https://fillvisa.com/blog/media/posts/24/ds160-personal-1-walkthrough-3.png" alt="" width="2688" height="3174" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fillvisa.com/blog/media/posts/24/responsive/ds160-personal-1-walkthrough-3-xs.png 640w ,https://fillvisa.com/blog/media/posts/24/responsive/ds160-personal-1-walkthrough-3-sm.png 768w ,https://fillvisa.com/blog/media/posts/24/responsive/ds160-personal-1-walkthrough-3-md.png 1024w ,https://fillvisa.com/blog/media/posts/24/responsive/ds160-personal-1-walkthrough-3-lg.png 1366w ,https://fillvisa.com/blog/media/posts/24/responsive/ds160-personal-1-walkthrough-3-xl.png 1600w ,https://fillvisa.com/blog/media/posts/24/responsive/ds160-personal-1-walkthrough-3-2xl.png 1920w"></figure>
 <p> </p>
 <p>Yes, that old browser technology from the early days of the web. Here's why I chose it over building a browser extension, and how we're using it for immigration forms.</p>
 <div class="post__toc">
@@ -162,8 +162,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://blog.fillvisa.com/why-immigration-professionals-should-think-twice-before-uploading-client-documents-to-chatgpt/"/>
-        <id>https://blog.fillvisa.com/why-immigration-professionals-should-think-twice-before-uploading-client-documents-to-chatgpt/</id>
+        <link href="https://fillvisa.com/blog/why-immigration-professionals-should-think-twice-before-uploading-client-documents-to-chatgpt/"/>
+        <id>https://fillvisa.com/blog/why-immigration-professionals-should-think-twice-before-uploading-client-documents-to-chatgpt/</id>
 
         <updated>2026-10-25T19:21:24+05:30</updated>
             <summary type="html">
@@ -327,8 +327,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://blog.fillvisa.com/heres-how-i-plan-on-protecting-my-saas-from-ai/"/>
-        <id>https://blog.fillvisa.com/heres-how-i-plan-on-protecting-my-saas-from-ai/</id>
+        <link href="https://fillvisa.com/blog/heres-how-i-plan-on-protecting-my-saas-from-ai/"/>
+        <id>https://fillvisa.com/blog/heres-how-i-plan-on-protecting-my-saas-from-ai/</id>
 
         <updated>2026-10-25T11:34:35+05:30</updated>
             <summary type="html">
@@ -551,8 +551,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://blog.fillvisa.com/all-fillvisa-forms-are-now-free-and-open-source/"/>
-        <id>https://blog.fillvisa.com/all-fillvisa-forms-are-now-free-and-open-source/</id>
+        <link href="https://fillvisa.com/blog/all-fillvisa-forms-are-now-free-and-open-source/"/>
+        <id>https://fillvisa.com/blog/all-fillvisa-forms-are-now-free-and-open-source/</id>
             <category term="Making Fillvisa"/>
 
         <updated>2026-10-08T11:43:03+05:30</updated>
@@ -665,8 +665,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://blog.fillvisa.com/fillvisa-is-now-open-source/"/>
-        <id>https://blog.fillvisa.com/fillvisa-is-now-open-source/</id>
+        <link href="https://fillvisa.com/blog/fillvisa-is-now-open-source/"/>
+        <id>https://fillvisa.com/blog/fillvisa-is-now-open-source/</id>
 
         <updated>2026-08-23T13:10:46+05:30</updated>
             <summary type="html">
@@ -677,7 +677,7 @@
         <content type="html">
             <![CDATA[
                 <p class="isSelectedEnd">Today, we’re taking an important step toward making immigration paperwork more accessible: <strong>Fillvisa is now open source.</strong></p>
-<figure class="post__image"><img loading="lazy"  src="https://blog.fillvisa.com/media/posts/20/os-1.PNG" alt="Fillvisa Open Source Github Repo" width="675" height="557" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://blog.fillvisa.com/media/posts/20/responsive/os-1-xs.PNG 640w ,https://blog.fillvisa.com/media/posts/20/responsive/os-1-sm.PNG 768w ,https://blog.fillvisa.com/media/posts/20/responsive/os-1-md.PNG 1024w ,https://blog.fillvisa.com/media/posts/20/responsive/os-1-lg.PNG 1366w ,https://blog.fillvisa.com/media/posts/20/responsive/os-1-xl.PNG 1600w ,https://blog.fillvisa.com/media/posts/20/responsive/os-1-2xl.PNG 1920w"></figure>
+<figure class="post__image"><img loading="lazy"  src="https://fillvisa.com/blog/media/posts/20/os-1.PNG" alt="Fillvisa Open Source Github Repo" width="675" height="557" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fillvisa.com/blog/media/posts/20/responsive/os-1-xs.PNG 640w ,https://fillvisa.com/blog/media/posts/20/responsive/os-1-sm.PNG 768w ,https://fillvisa.com/blog/media/posts/20/responsive/os-1-md.PNG 1024w ,https://fillvisa.com/blog/media/posts/20/responsive/os-1-lg.PNG 1366w ,https://fillvisa.com/blog/media/posts/20/responsive/os-1-xl.PNG 1600w ,https://fillvisa.com/blog/media/posts/20/responsive/os-1-2xl.PNG 1920w"></figure>
 <p class="isSelectedEnd">The source code for Fillvisa is publicly available on GitHub:</p>
 <p class="isSelectedEnd"><a href="https://github.com/athos2113/fillvisa-os"><strong>github.com/athos2113/fillvisa-os</strong></a></p>
 <p class="isSelectedEnd">Anyone can inspect the code, run Fillvisa themselves, share feedback, or build something entirely new on top of it.</p>
@@ -696,7 +696,7 @@
 </ul>
 <p class="isSelectedEnd">You don’t have to be a developer to use Fillvisa. Our hosted version at <strong><a href="https://fillvisa.com/">Fillvisa.com</a></strong> will continue to exist.</p>
 <p>Open source simply gives users another option.</p>
-<figure class="post__image"><img loading="lazy"  src="https://blog.fillvisa.com/media/posts/20/os-2.PNG" alt="Fillvisa Open Source Edition" width="1753" height="797" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://blog.fillvisa.com/media/posts/20/responsive/os-2-xs.PNG 640w ,https://blog.fillvisa.com/media/posts/20/responsive/os-2-sm.PNG 768w ,https://blog.fillvisa.com/media/posts/20/responsive/os-2-md.PNG 1024w ,https://blog.fillvisa.com/media/posts/20/responsive/os-2-lg.PNG 1366w ,https://blog.fillvisa.com/media/posts/20/responsive/os-2-xl.PNG 1600w ,https://blog.fillvisa.com/media/posts/20/responsive/os-2-2xl.PNG 1920w"></figure>
+<figure class="post__image"><img loading="lazy"  src="https://fillvisa.com/blog/media/posts/20/os-2.PNG" alt="Fillvisa Open Source Edition" width="1753" height="797" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://fillvisa.com/blog/media/posts/20/responsive/os-2-xs.PNG 640w ,https://fillvisa.com/blog/media/posts/20/responsive/os-2-sm.PNG 768w ,https://fillvisa.com/blog/media/posts/20/responsive/os-2-md.PNG 1024w ,https://fillvisa.com/blog/media/posts/20/responsive/os-2-lg.PNG 1366w ,https://fillvisa.com/blog/media/posts/20/responsive/os-2-xl.PNG 1600w ,https://fillvisa.com/blog/media/posts/20/responsive/os-2-2xl.PNG 1920w"></figure>
 <h2>Why are we open sourcing Fillvisa?</h2>
 <p>There wasn’t one single reason. It was a combination of feedback from users and our broader vision for what Fillvisa could become.</p>
 <h3>1. Immigration software should be transparent</h3>
@@ -768,8 +768,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://blog.fillvisa.com/the-world-cup-fast-pass-visa-isnt-what-you-think-it-is/"/>
-        <id>https://blog.fillvisa.com/the-world-cup-fast-pass-visa-isnt-what-you-think-it-is/</id>
+        <link href="https://fillvisa.com/blog/the-world-cup-fast-pass-visa-isnt-what-you-think-it-is/"/>
+        <id>https://fillvisa.com/blog/the-world-cup-fast-pass-visa-isnt-what-you-think-it-is/</id>
             <category term="Law + UX"/>
 
         <updated>2026-06-18T02:00:17+05:30</updated>
@@ -825,8 +825,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://blog.fillvisa.com/germany-and-france-just-made-life-easier-for-indian-travelers-heres-what-it-actually-means/"/>
-        <id>https://blog.fillvisa.com/germany-and-france-just-made-life-easier-for-indian-travelers-heres-what-it-actually-means/</id>
+        <link href="https://fillvisa.com/blog/germany-and-france-just-made-life-easier-for-indian-travelers-heres-what-it-actually-means/"/>
+        <id>https://fillvisa.com/blog/germany-and-france-just-made-life-easier-for-indian-travelers-heres-what-it-actually-means/</id>
             <category term="Law + UX"/>
 
         <updated>2026-06-08T11:23:59+05:30</updated>
@@ -882,8 +882,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://blog.fillvisa.com/100000-fake-degrees/"/>
-        <id>https://blog.fillvisa.com/100000-fake-degrees/</id>
+        <link href="https://fillvisa.com/blog/100000-fake-degrees/"/>
+        <id>https://fillvisa.com/blog/100000-fake-degrees/</id>
             <category term="Law + UX"/>
 
         <updated>2026-06-08T11:11:26+05:30</updated>
@@ -940,8 +940,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://blog.fillvisa.com/the-docketwise-breach-should-alarm-every-immigration-professional/"/>
-        <id>https://blog.fillvisa.com/the-docketwise-breach-should-alarm-every-immigration-professional/</id>
+        <link href="https://fillvisa.com/blog/the-docketwise-breach-should-alarm-every-immigration-professional/"/>
+        <id>https://fillvisa.com/blog/the-docketwise-breach-should-alarm-every-immigration-professional/</id>
             <category term="Law + UX"/>
 
         <updated>2026-06-08T10:52:35+05:30</updated>
@@ -1006,8 +1006,8 @@
         <author>
             <name>Junaid Khan</name>
         </author>
-        <link href="https://blog.fillvisa.com/why-the-us-embassy-cancelled-2000-visa-appointments-and-what-it-means-for-ds-160-applicants/"/>
-        <id>https://blog.fillvisa.com/why-the-us-embassy-cancelled-2000-visa-appointments-and-what-it-means-for-ds-160-applicants/</id>
+        <link href="https://fillvisa.com/blog/why-the-us-embassy-cancelled-2000-visa-appointments-and-what-it-means-for-ds-160-applicants/"/>
+        <id>https://fillvisa.com/blog/why-the-us-embassy-cancelled-2000-visa-appointments-and-what-it-means-for-ds-160-applicants/</id>
 
         <updated>2026-05-21T18:06:12+05:30</updated>
             <summary type="html">
