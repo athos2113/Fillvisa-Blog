@@ -1,0 +1,4 @@
+RewriteEngine On
+
+RewriteCond %{HTTP_HOST} ^blog\.fillvisa\.com$ [NC]
+RewriteRule ^(.*)$ https://fillvisa.com/blog/$1 [R=301,L]
